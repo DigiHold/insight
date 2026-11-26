@@ -109,4 +109,4 @@ Next.js 16 (App Router, standalone) + React 19 + TypeScript + Tailwind CSS v4. C
 
 ## License
 
-[MIT](LICENSE). Built by [Nicolas Lecocq](https://nicolaslecocq.com).
+[MIT](LICENSE). Built by [Nicolas Lecocq](https://nicolas-lecocq.com/en/).

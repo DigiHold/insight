@@ -698,7 +698,7 @@ export default function Dashboard({ demoSite, shareToken }: { demoSite?: SiteIte
 
         <footer className="mt-auto flex flex-col items-center gap-0.5 pt-10 text-center text-xs text-zinc-400 dark:text-zinc-600">
           <span>Insight, private real-time analytics. Updates every 5 seconds.</span>
-          <span className="font-[family-name:var(--font-sign)] text-base italic">by <a href="https://nicolaslecocq.com" target="_blank" rel="noopener noreferrer" className="text-zinc-500 underline-offset-2 transition-colors hover:text-[#ffa950] hover:underline dark:text-zinc-400">Nicolas&nbsp;Lecocq</a></span>
+          <span className="font-[family-name:var(--font-sign)] text-base italic">by <a href="https://nicolas-lecocq.com/en/" target="_blank" rel="noopener noreferrer" className="text-zinc-500 underline-offset-2 transition-colors hover:text-[#ffa950] hover:underline dark:text-zinc-400">Nicolas&nbsp;Lecocq</a></span>
         </footer>
       </div>
 
@@ -748,7 +748,7 @@ function Logo() {
       <div className="flex flex-col leading-none">
         <span className="head text-base font-bold tracking-tight text-zinc-900 dark:text-zinc-50">Insight</span>
         <span className="-mt-1 ml-[0.5rem] font-[family-name:var(--font-sign)] text-sm italic leading-none text-zinc-400 dark:text-zinc-500">
-          by <a href="https://nicolaslecocq.com" target="_blank" rel="noopener noreferrer" className="text-zinc-500 transition-colors hover:text-[#ffa950] dark:text-zinc-400">Nicolas&nbsp;Lecocq</a>
+          by <a href="https://nicolas-lecocq.com/en/" target="_blank" rel="noopener noreferrer" className="text-zinc-500 transition-colors hover:text-[#ffa950] dark:text-zinc-400">Nicolas&nbsp;Lecocq</a>
         </span>
       </div>
     </div>
